@@ -21,12 +21,12 @@ app.get("/user", (req, res) => {
 });
 
 app.post("/user", (req, res) => {
-    console.log("what happen");
-    console.log(req.body);
-    const newUser = req.body
-    newUser.id = userData.length + 1;
-
-    res.send(newUser)
+    console.log("working on client!");
+    const newData = req.body;
+    newData.id = userData.length + 1;
+    userData.push(newData);
+    res.send(newData);
+    
     
     
 })
